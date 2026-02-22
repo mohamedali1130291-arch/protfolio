@@ -1,0 +1,120 @@
+:root {
+    --primary-color: #033b4a;
+    --secondary-color: #20c997;
+    --gray: #4a4a4d;
+    --bg-primary: #ecf0f3;
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Cairo', sans-serif;
+}
+ul {
+    list-style: none;
+}
+a {
+    text-decoration: none;
+}
+header {
+    background: var(--bg-primary);
+    height: 100vh;
+}
+header .navbar {
+    background-color: #fff;
+    border-bottom: 1px solid #ccc;
+    position: fixed;
+    width: 100%;
+}
+
+nav {
+    display: flex;
+    justify-content:space-between;
+    align-items: center;
+    height: 80px;
+    width: 80%;
+    margin: auto;
+
+}
+header .logo {
+    color: var(--primary-color);
+    font-size: 25px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    word-spacing: 1px;
+} 
+header .navbar nav ul li {
+    display: inline-block;
+    padding: 50px 32px;
+}
+nav ul li a {
+    color: var(--primary-color);
+    font-weight: 600;
+    padding: 14px 25px;
+    transition: 0.5s;
+}
+nav ul li a:hover {
+        background-color: #555;
+        color: var(--secondary-color);
+        border-radius: 6px;
+}
+
+header .Header-content {
+    display: flex;
+    justify-content: space-between;
+    width: 80%;
+    margin: auto;
+    padding-top: 120px;
+    }
+
+.content-text h4 {
+    color: var(--secondary-color);
+    font-size: 30px;
+    letter-spacing: 2px;
+    margin: 120px 0 15px;
+}
+.content-text h1 {
+    color: var(--primary-color);
+    text-shadow: 3px 3px 3px rgba(0, 0, 0, 0.2);
+    font-size: 60px;
+    font-family: 700;
+    text-transform: capitalize;
+    letter-spacing: 1px;
+    word-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.content-text h3 {
+    color: var(--primary-color);
+    font-size: 27px;
+    letter-spacing: 1px;
+    padding-bottom: 20px;
+}
+
+/* Payment method styling for checkout form */
+.payment-method {
+    align-items: center;
+}
+.payment-method .form-check {
+    padding: 6px 10px;
+    background: #ffffff;
+    border: 1px solid #e9ecef;
+    border-radius: 8px;
+}
+.payment-method .form-check + .form-check {
+    margin-left: 8px;
+}
+.payment-method .form-check-input {
+    transform: scale(1.05);
+    margin-inline-start: 0.4rem;
+}
+.payment-method .form-check-label {
+    font-weight: 600;
+    color: var(--gray);
+}

@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pharma - Your Trusted Pharmacy</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flatpickr/dist/flatpickr.min.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+        xintegrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="styles2.css">
+    <!-- <link rel="stylesheet" href="home.css"> -->
+</head>
+
+<body>
+    <nav  class="navbar navbar-expand-lg" id="mainNavbar">
+        <div class="container">
+            <a class="navbar-brand" href="#">
+                <i class="fas fa-prescription-bottle-medical"></i> صيدلية الامل
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav" style="font-size: 20px;">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item text-center">
+                        <a class="nav-link active" aria-current="page" href="#about">عن الصيدليه </a>
+                    </li>
+                    
+                    <li class="nav-item text-center">
+                        <a class="nav-link" href="products.html">المنتجات</a>
+                    </li>
+
+                    <li class="nav-item text-center">
+                        <a class="nav-link" href="#services">خدماتنا</a>
+                    </li>
+
+                    <li class="nav-item text-center">
+                        <a class="nav-link" href="#offers">العروض</a>
+                    </li>
+                    
+                    <li class="nav-item text-center">
+                        <a class="nav-link" href="#contact">تواصل معنا</a>
+                    </li>
+                    <li class="nav-item text-center">
+                        <a class="nav-link" href="login2.html">تسجيل دخول الادمن</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+
+    <section id="hero" class="hero-section">
+        <div class="container">
+            <div class="hero-content">
+                <h1>مرحبا بكم في صيدليه الامل <br> تأسست عام 2025</h1>
+                <p>مؤسسين الصيدليه تيم 87</p>
+                <a href="login.html" class="btn btn-primary btn-lg btn-hero">قم بتسجيل الدخول</a>
+                <a href="register.html" class="btn btn-outline-light btn-lg btn-hero">إنشاء حساب</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="section-padding">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <img src="packings-pills-capsules-medicines.jpg"
+                        alt="About PharmaSleek Team" class="img-fluid about-us-img">
+                </div>
+                <div class="col-lg-6 about-us-content" style="font-weight: bold;">
+                    <div class="section-title text-start ps-lg-3" >
+                        <h2 class="text-start" >مرحبا بكم في صيدلية الامل</h2>
+                    </div>
+                    <p class="ps-lg-3">صيدلية الامل  ليست مجرد صيدلية؛ نحن شركاؤك في الصحة. مهمتنا هي تقديم رعاية دوائية عالية الجودة ومتاحة للجميع، وحلول صحية مبتكرة، ودعم رحيم لكل فرد نخدمه.</p>
+                    <p class="ps-lg-3">نحن نؤمن بالنهج الشمولي للصحة والعافية، والذي يجمع بين المعرفة المتخصصة والالتزام العميق بصحة مجتمعنا. قيمنا المتمثلة في النزاهة، وتركيزنا على المريض، والتميز هو الموجه لكل ما نقوم به.</p>
+                    <ul class="list-unstyled mt-4 ps-lg-3">
+                        <li class="mb-2"><i class="fas fa-check-circle text-primary me-2"></i>إدارة الأدوية المخصصة</li>
+                        <li class="mb-2"><i class="fas fa-check-circle text-primary me-2"></i> مجموعة شاملة من منتجات الصحة والعافية</li>
+                        <li class="mb-2"><i class="fas fa-check-circle text-primary me-2"></i> هدفنا تعزيز مجتمع أكثر صحة</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="section-padding bg-light">
+        <div class="container">
+            <div class="section-title">
+                <h2>خدماتنا الشاملة</h2>
+                <p>تقديم الرعاية الصيدلانية المتميزة، مصممة وفق احتياجاتك.</p>
+            </div>
+            <div class="row">
+                <div class="col-md-6 col-lg-4 mb-4">
+                    <div class="service-card">
+                        <div class="icon"><i class="fas fa-pills"></i></div>
+                        <h4>خدمات الوصفات الطبية</h4>
+                        <p>تعبئة الوصفات الطبية بدقة وسرعة وموثوقية، مع خيارات مريحة لإعادة التعبئة بسهولة ومزامنة الأدوية للحفاظ على انتظام علاجك.
+                        </p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4 mb-4">
+                    <div class="service-card">
+                        <div class="icon"><i class="fas fa-syringe"></i></div>
+                        <h4>التطعيمات & اللقاحات</h4>
+                        <p>احمِ نفسك وأحبّاءك من خلال مجموعة واسعة من اللقاحات، يتم إعطاؤها بواسطة صيادلتنا المعتمدين.
+                        </p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4 mb-4">
+                    <div class="service-card">
+                        <div class="icon"><i class="fas fa-stethoscope"></i></div>
+                        <h4>الفحوصات الصحية</h4>
+                        <p>خدمات مريحة لمراقبة الصحة، بما في ذلك فحوصات ضغط الدم، والكوليسترول، ونسبة السكر في الدم.
+                        </p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4 mb-4">
+                    <div class="service-card">
+                        <div class="icon"><i class="fas fa-capsules"></i></div>
+                        <h4>تتوفر فيتامينات متنوعه</h4>
+                        <p>مجموعة واسعة من الأدوية ، والفيتامينات، والمكملات، ومنتجات العناية الشخصية.</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4 mb-4">
+                    <div class="service-card">
+                        <div class="icon"><i class="fas fa-shipping-fast"></i></div>
+                        <h4>التوصيل السريع</h4>
+                        <p>احصل على وصفاتك الطبية واحتياجاتك الصحية الأساسية مُوصَّلة إلى باب منزلك بسرعة وسرية تامة.
+                        </p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4 mb-4">
+                    <div class="service-card">
+                        <div class="icon"><i class="fas fa-user-nurse"></i></div>
+                        <h4>إدارة العلاج الدوائي</h4>
+                        <p>استشارات مخصّصة لمراجعة أدويتك، وتعزيز فعاليتها، وتقليل آثارها الجانبية.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+
+    
+    <section id="offers" class="discount-offer-section">
+        <div class="container">
+            <h2>عروض صحية لفترة محدودة!</h2>
+            <p>لا تفوت عروضنا الحصرية على منتجات وخدمات الصحة المختارة. رفاهيتك أصبحت أكثر توفيرًا </p>
+            <div class="row justify-content-center align-items-center">
+                <div class="col-md-8">
+                    <span class="display-4">وفر حتى 25%</span>
+                    <p class="lead">على جميع ماركات الفيتامينات والمكملات هذا الأسبوع!</p>
+                    <a href="#products" class="btn btn-light btn-lg">تسوق الآن ووفر</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section id="why-choose-us" class="section-padding">
+        <div class="container">
+            <div class="section-title">
+                <h2>لماذا تثق بامان صحتك مع لصدلية الامل ؟</h2>
+                <p>اكتشف الفرق مع صيدلية الامل – حيث يلتقي الاهتمام والخبرة والراحة.</p>
+            </div>
+            <div class="row" >
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="feature-item">
+                        <div class="icon"><i class="fas fa-hand-holding-medical"></i></div>
+                        <h5>صحة المريض هي اولويتنا</h5>
+                        <p style="font-weight: bold;">صحتك ورفاهيتك هما أولويتنا القصوى. نحن نقدم رعاية واهتمامًا شخصيًا.</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="feature-item">
+                        <div class="icon"><i class="fas fa-users-cog"></i></div>
+                        <h5>فريق عمل مؤهل وكفء</h5>
+                        <p style="font-weight: bold;">فريقنا من الصيادلة ذوي الخبرة والمتخصصين في الرعاية الصحية ملتزم بخدمتكم.</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="feature-item">
+                        <div class="icon"><i class="fas fa-shield-alt"></i></div>
+                        <h5>الجودة والثقة</h5>
+                        <p style="font-weight: bold;">نحن نلتزم بأعلى معايير الجودة والأخلاق في جميع منتجاتنا وخدماتنا.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <section id="blog" class="section-padding">
+        <div class="container">
+            <div class="section-title">
+                <h2>جرعتك اليومية من العافية</h2>
+                <p>اكتشف مقالات مفيدة ونصائح وأخبار لتعزيز رحلة صحتك.</p>
+            </div>
+            <div class="row">
+                <div class="col-md-6 col-lg-4 mb-4">
+                    <div class="blog-card">
+                        <img src="https://raw.githubusercontent.com/farazc60/Project-Images/refs/heads/main/Pharmacy%20Website%20Template/mindful-eating-a-path-to-better-health.webp"
+                            alt="Mindful Eating: A Path to Better Health">
+                        <div class="card-body">
+                            <h5 class="card-title">الأكل الصحي: طريق نحو صحة أفضل</h5>
+                            <p class="card-text">اكتشف كيف يمكن للأكل الواعي أن يحوّل علاقتك بالطعام ويحسّن الهضم </p>
+                            <a href="https://yummy.layalina.com/%D8%A7%D9%84%D8%BA%D8%B0%D8%A7%D8%A1-%D8%A7%D9%84%D8%B5%D8%AD%D9%8A-%D9%81%D9%88%D8%A7%D8%A6%D8%AF%D9%87-%D9%88%D8%A3%D9%81%D8%B6%D9%84-10-%D8%A3%D8%B7%D8%B9%D9%85%D8%A9-%D8%B5%D8%AD%D9%8A%D8%A9-655302.html" class="read-more" >قراءه المقاله كامله <i class="fas fa-arrow-right ms-1"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4 mb-4">
+                    <div class="blog-card">
+                        <img src="https://raw.githubusercontent.com/farazc60/Project-Images/refs/heads/main/Pharmacy%20Website%20Template/the-benefits-of-a-digital-detox.webp"
+                            alt="Blog Post 2">
+                        <div class="card-body">
+                            <h5 class="card-title">فوائد التخلص من إدمان الشاشات</h5>
+                            <p class="card-text">اكتشف لماذا يمكن أن تساعدك الابتعاد عن الشاشات في تعزيز صفاء ذهنك وتقليل التوتر.</p>
+                            <a href="https://vitaminati.com/%D8%A7%D9%84%D8%A5%D8%AF%D9%85%D8%A7%D9%86-%D8%A7%D9%84%D8%B1%D9%82%D9%85%D9%8A/#:~:text=%D9%81%D9%8A%20%D8%A7%D9%84%D8%B9%D8%B5%D8%B1%20%D8%A7%D9%84%D8%B1%D9%82%D9%85%D9%8A%20%D8%A7%D9%84%D9%8A%D9%88%D9%85%D8%8C%20%D9%8A%D8%B1%D8%AA%D8%A8%D8%B7%20%D8%A7%D9%84%D8%A5%D9%81%D8%B1%D8%A7%D8%B7%20%D9%81%D9%8A%20%D9%88%D9%82%D8%AA,%D9%81%D9%8A%20%D8%AA%D8%AD%D8%B3%D9%8A%D9%86%20%D8%A7%D9%84%D9%88%D8%B6%D9%88%D8%AD%20%D8%A7%D9%84%D8%B9%D9%82%D9%84%D9%8A%20%D9%88%D8%A7%D9%84%D8%B1%D9%81%D8%A7%D9%87%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D8%A7%D8%B7%D9%81%D9%8A%D8%A9%20%D9%88%D8%A7%D9%84%D8%B5%D8%AD%D8%A9%20%D8%A7%D9%84%D8%B9%D8%A7%D9%85%D8%A9." class="read-more">قراءه المقاله كامله  <i class="fas fa-arrow-right ms-1"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4 mb-4">
+                    <div class="blog-card">
+                        <img src="https://raw.githubusercontent.com/farazc60/Project-Images/refs/heads/main/Pharmacy%20Website%20Template/simple-ways-to-stay-active-daily.webp"
+                            alt="Blog Post 3">
+                        <div class="card-body">
+                            <h5 class="card-title">طرق بسيطة للبقاء نشيطًا يوميًا</h5>
+                            <p class="card-text">أدخل المزيد من الحركة في روتينك مع هذه النصائح البسيطة والفعّالة.</p>
+                            <a href="https://eijaby.com/e/%D8%A5%D9%84%D9%8A%D9%83-%D8%B7%D8%B1%D9%82-%D9%88%D8%AE%D8%B7%D9%88%D8%A7%D8%AA-%D8%B3%D9%87%D9%84%D8%A9-%D8%AA%D8%AC%D8%B9%D9%84%D9%83-%D9%86%D8%B4%D9%8A%D8%B7%D8%A7" class="read-more">قراءه المقاله كامله  <i class="fas fa-arrow-right ms-1"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- <section id="consultation" class="section-padding bg-light">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="section-title">
+                        <h2>احجز استشارة مخصّصة</h2>
+                        <p>تواصل مع صيادلتنا الخبراء للحصول على نصائح ودعم مخصصين لك</p>
+                    </div>
+                    <div class="booking-form">
+                        <form id="consultationForm">
+                            <div class="row">
+                                <div class="col-md-6 mb-3">
+                                    <label for="consultName" class="form-label">الاسم الكامل <span
+                                            class="text-danger">*</span></label>
+                                    <input type="text" class="form-control" id="consultName"
+                                        placeholder="e.g., John Doe" required>
+                                </div>
+                                <div class="col-md-6 mb-3">
+                                    <label for="consultEmail" class="form-label">Email Address <span
+                                            class="text-danger">*</span></label>
+                                    <input type="email" class="form-control" id="consultEmail"
+                                        placeholder="e.g., name@example.com" required>
+                                </div>
+                            </div>
+                            <div class="row">
+                                <div class="col-md-6 mb-3">
+                                    <label for="consultPhone" class="form-label">Phone Number <span
+                                            class="text-danger">*</span></label>
+                                    <input type="tel" class="form-control" id="consultPhone"
+                                        placeholder="e.g., +1 (555) 123-4567" required>
+                                </div>
+                                <div class="col-md-6 mb-3">
+                                    <label for="consultDate" class="form-label">Preferred Date <span
+                                            class="text-danger">*</span></label>
+                                    <input type="text" class="form-control" id="consultDate" placeholder="Select a date"
+                                        required>
+                                </div>
+                            </div>
+                            <div class="mb-3">
+                                <label for="consultService" class="form-label">Type of Consultation <span
+                                        class="text-danger">*</span></label>
+                                <select class="form-select" id="consultService" required>
+                                    <option selected disabled value="">Please select a service...</option>
+                                    <option value="medication_review">Medication Review & Management</option>
+                                    <option value="vaccination_info">Vaccination & Immunization Advice</option>
+                                    <option value="health_screening_advice">Health Screening Follow-up</option>
+                                    <option value="wellness_planning">Wellness & Lifestyle Planning</option>
+                                    <option value="general_health_query">General Health Inquiry</option>
+                                </select>
+                            </div>
+                            <div class="mb-4">
+                                <label for="consultMessage" class="form-label">Additional Notes or Questions</label>
+                                <textarea class="form-control" id="consultMessage" rows="4"
+                                    placeholder="Let us know if you have specific questions or concerns..."></textarea>
+                            </div>
+                            <div class="text-center">
+                                <button type="submit" class="btn btn-primary btn-lg">Request Appointment</button>
+                            </div>
+                        </form>
+                        <div id="consultationFormFeedback" class="mt-4"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section> -->
+
+    <section id="faq" class="section-padding faq-section" style="direction: rtl; font-weight: bold;">
+        <div class="container">
+            <div class="section-title">
+                <h2>إجابات الاسئله الاكثر تكرار</h2>
+                <p>اعثر على إجابات سريعة للاستفسارات الشائعة حول خدمات وسياسات صيدلية الامل.</p>
+            </div>
+            <div class="accordion" id="faqAccordion">
+                <div class="accordion-item">
+                    <h2 class="accordion-header" id="headingOne">
+                        <button class="accordion-button" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+                        هل الأدوية مضمونة؟    
+                        </button>
+                    </h2>
+                    <div id="collapseOne" class="accordion-collapse collapse show" aria-labelledby="headingOne"
+                        data-bs-parent="#faqAccordion">
+                        <div class="accordion-body">
+                        نعم، جميع الأدوية مضمونة ومصرح بها من الجهات الصحية المختصة.
+                        </div>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <h2 class="accordion-header" id="headingTwo">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+                            ما هي فوائد خدمة التوصيل إلى المنزل الخاصة بكم؟
+                        </button>
+                    </h2>
+                    <div id="collapseTwo" class="accordion-collapse collapse" aria-labelledby="headingTwo"
+                        data-bs-parent="#faqAccordion">
+                        <div class="accordion-body">
+                            خدمة التوصيل إلى المنازل لدينا مصممة لراحتك. نحن نقدم توصيل الوصفات الطبية والمنتجات الصحية المختارة مجانًا وبسرعة وبشكل سلس إلى باب منزلك، مما يوفر لك الوقت والجهد. نحن نخدم معظم المناطق المحلية؛ يرجى الاتصال بنا لتأكيد الأهلية.
+                        </div>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <h2 class="accordion-header" id="headingThree">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+                            هل يمكن طلب منتجات مستورده من الخارج ؟
+                        </button>
+                    </h2>
+                    <div id="collapseThree" class="accordion-collapse collapse" aria-labelledby="headingThree"
+                        data-bs-parent="#faqAccordion">
+                        <div class="accordion-body">
+                            نعم متاح لدينا خدمة طلب منتج مخصوص من الخارج حسب طلب العميل
+                        </div>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <h2 class="accordion-header" id="headingFour">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#collapseFour" aria-expanded="false" aria-controls="collapseFour">
+                            هل يمكنني طلب الأدوية بدون وصفة طبية؟
+                        </button>
+                    </h2>
+                    <div id="collapseFour" class="accordion-collapse collapse" aria-labelledby="headingFour"
+                        data-bs-parent="#faqAccordion">
+                        <div class="accordion-body">
+                            لا، نحن نطلب وصفة طبية صالحة لطلب الأدوية.
+                        </div>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <h2 class="accordion-header" id="headingFive">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#collapseFive" aria-expanded="false" aria-controls="collapseFive">
+                            كيف يمكنني التواصل معكم؟
+                        </button>
+                    </h2>
+                    <div id="collapseFive" class="accordion-collapse collapse" aria-labelledby="headingFive"
+                        data-bs-parent="#faqAccordion">
+                        <div class="accordion-body">
+                            يمكنك التواصل معنا عبر البريد الإلكتروني أو الهاتف.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+
+    <section id="contact" class="section-padding" style="direction: rtl;">
+        <div class="container">
+            <div class="section-title">
+                <h2>تواصل معنا </h2>
+                <p>نحن هنا لمساعدتك تواصل معنا بأسئلتك، أو خطط لزيارتك إلى صيدليتنا</p>
+            </div>
+            <div class="row">
+                <div class="col-lg-6 mb-5 mb-lg-0">
+                    <div class="contact-form h-100 d-flex flex-column">
+                        <h4 class="mb-4">تواصل معنا</h4>
+                        <form id="contactForm" class="flex-grow-1">
+                            <div class="mb-3">
+                                <label for="contactName" class="form-label">الاسم بالكامل <span
+                                        class="text-danger">*</span></label>
+                                <input type="text" class="form-control" id="contactName" placeholder="Your Full Name"
+                                    required>
+                            </div>
+                            <div class="mb-3">
+                                <label for="contactEmail" class="form-label">البريد الالكتروني <span
+                                        class="text-danger">*</span></label>
+                                <input type="email" class="form-control" id="contactEmail"
+                                    placeholder="your.email@example.com" required>
+                            </div>
+                            <div class="mb-3">
+                                <label for="contactSubject" class="form-label">السبب <span
+                                        class="text-danger">*</span></label>
+                                <input type="text" class="form-control" id="contactSubject"
+                                    placeholder="Reason for Contact" required>
+                            </div>
+                            <div class="mb-3">
+                                <label for="contactMessage" class="form-label">الرساله <span
+                                        class="text-danger">*</span></label>
+                                <textarea class="form-control" id="contactMessage" rows="5"
+                                    placeholder="Please type your message here..." required></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary btn-lg w-100">ارسال</button>
+                        </form>
+                        <div id="contactFormFeedback" class="mt-3"></div>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <h4 class="mb-4">معلومات عن الصيدليه</h4>
+                    <div class="contact-info-item">
+                        <div class="icon"><i class="fas fa-map-marked-alt"></i></div>
+                        <div>
+                            <strong>قم بزيارتنا:</strong>
+                            كفر الشيخ - المعهد العالي للإداره والتكنولوجيا
+                        </div>
+                    </div>
+                    <div class="contact-info-item">
+                        <div class="icon"><i class="fas fa-phone-volume"></i></div>
+                        <div>
+                            <strong>اتصل بنا:</strong>
+                            <a href="">01025703626</a>
+                        </div>
+                    </div>
+                    <div class="contact-info-item">
+                        <div class="icon"><i class="fas fa-envelope-open-text"></i></div>
+                        <div>
+                            <strong>ارسل ايميل:</strong>
+                            <a href="">Mohamed.ali1130@gmail.com</a>
+                        </div>
+                    </div>
+                    <div class="contact-info-item">
+                        <div class="icon"><i class="far fa-clock"></i></div>
+                        <div>
+                            <strong>ساعات العمل الرسميه:</strong>
+                            Mon - Fri: 8:30 AM - 7:30 PM<br>
+                            Sat: 9:00 AM - 4:00 PM<br>
+                            Sun: Closed
+                        </div>
+                    </div>
+                    <div class="map-container mt-4">
+                        <iframe title="Google Maps Location of pharmacy"
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d6911.440188321778!2d30.9638091934643!3d31.108955403365034!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x14f7ab658126b31f%3A0xdc1d105344d26923!2z2KfZhNmF2LnZh9ivINin2YTYudin2YTZiiDZhNmE2KXYr9in2LHZhyDZiNiq2YPZhtmI2YTZiNis2YrYpyDYp9mE2YXYudmE2YjZhdin2Ko!5e0!3m2!1sar!2seg!4v1771190021239!5m2!1sar!2seg" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">/>
+                            </iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer" style="direction: rtl;" >
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 col-md-6 mb-4 mb-lg-0">
+                    <h5><i class="fas fa-prescription-bottle-medical me-2"></i>صيدليه الامل</h5>
+                    <p class="small">شريكك المخلص في تحقيق الصحة والعافية المثلى. نحن ملتزمون بتقديم رعاية دوائية استثنائية، ونصائح خبراء، ومجموعة شاملة من المنتجات الصحية</p>
+                </div>
+                <div class="col-lg-2 col-md-6 mb-4 mb-lg-0">
+                    <h5>الصفحات</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#products">Products</a></li>
+                        <li><a href="#latest-medicines">New In</a></li>
+                        <li><a href="#offers">Offers</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-4 mb-md-0">
+                    <h5>الدعم</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="#faq">FAQ</a></li>
+                        <li><a href="#consultation">Book Consultation</a></li>
+                        <li><a href="#contact">Contact Us</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <h5>تابعنا علي مواقع التواصل الاجتماعي الاخري</h5>
+                    <p class="small mb-2">تابع آخر أخبارنا ونصائح الصحة على وسائل التواصل الاجتماعي</p>
+                    <div class="social-icons">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+        crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/flatpickr"></script>
+    <script src="script2.js"></script>
+</body>
+</html>
